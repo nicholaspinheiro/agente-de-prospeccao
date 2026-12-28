@@ -1,0 +1,66 @@
+{
+  "ops": [
+    {
+      "tag": "marica-otica",
+      "status": "completed",
+      "data": {
+        "results": [
+          {
+            "data": {
+              "results": [
+                {
+                  "feature_id": "exemplo-1",
+                  "name": "Ótica Fictícia",
+                  "phone": "(21) 90000-0001",
+                  "phone_e164": "+5521900000001",
+                  "website": "https://instagram.com/exemplo",
+                  "rating": 4.8,
+                  "review_count": 21,
+                  "address": "Rua Fictícia, 100",
+                  "maps_url": "https://example.com/mapa",
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "exemplo-2",
+                  "name": "Clínica Exemplo",
+                  "phone": "(21) 90000-0002",
+                  "phone_e164": "+5521900000002",
+                  "website": null,
+                  "rating": 4.8,
+                  "review_count": 22,
+                  "address": "Rua Fictícia, 100",
+                  "maps_url": "https://example.com/mapa",
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "exemplo-3",
+                  "name": "Móveis Modelo",
+                  "phone": "(21) 90000-0003",
+                  "phone_e164": "+5521900000003",
+                  "website": "https://example.com",
+                  "rating": 4.8,
+                  "review_count": 23,
+                  "address": "Rua Fictícia, 100",
+                  "maps_url": "https://example.com/mapa",
+                  "business_status": "operational"
+                },
+                {
+                  "feature_id": "exemplo-4",
+                  "name": "Dentista Teste",
+                  "phone": "(21) 3000-0004",
+                  "phone_e164": "+552130000004",
+                  "website": null,
+                  "rating": 4.8,
+                  "review_count": 24,
+                  "address": "Rua Fictícia, 100",
+                  "maps_url": "https://example.com/mapa",
+                  "business_status": "operational"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

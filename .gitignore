@@ -1,0 +1,7 @@
+# Dados reais de contatos nunca vão para o repositório
+contatos.csv
+descartados.csv
+dados/*
+!dados/.gitkeep
+__pycache__/
+.env*
